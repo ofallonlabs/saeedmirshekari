@@ -2993,7 +2993,7 @@ myh1:hover span{
 
 
 .purecounter::after {
-  content: '%';
+  content: '';
 }
 
 
